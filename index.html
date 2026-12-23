@@ -13,7 +13,7 @@
 </head>
 <body>
 <h1>Privacy Policy for Wobble</h1>
-<p>Last updated: December 6, 2026</p>
+<p>Last updated: December 23, 2026</p>
 
 <p>Wobble ("we", "our", "us") is an English language practice app that connects users for live audio conversations and provides an AI conversation partner. This Privacy Policy explains what data we collect, how we use it, and who we share it with.</p>
 
@@ -23,7 +23,7 @@
   <li><strong>Language level</strong> - The English proficiency level you select in the app.</li>
   <li><strong>Call audio and recordings</strong> - Audio from your microphone is transmitted to your conversation partner during a live call. Calls may also be <strong>recorded</strong> so that we can generate a practice report for you.</li>
   <li><strong>Transcripts and practice reports</strong> - Recorded audio is converted to text (transcribed) and analyzed to produce a written report about your speaking (vocabulary, fluency, estimated level). Reports are stored so you can download them.</li>
-  <li><strong>AI conversation audio</strong> - When you talk to the AI conversation partner, your audio is sent to and processed by a third-party AI provider to power the real-time conversation.</li>
+  <li><strong>AI conversation audio</strong> - When you talk to the AI conversation partner, your audio is sent to and processed by third-party AI providers to power the real-time conversation.</li>
   <li><strong>Friends and messages</strong> - If you add friends and chat, we store your connections and message contents to deliver the chat feature.</li>
   <li><strong>Payment information</strong> - If you subscribe to Premium, payment is processed by Stripe. We do not store your card details; we receive only your subscription status.</li>
 </ul>
@@ -43,7 +43,7 @@
 <p>To create practice reports, calls may be recorded, the recording is transcribed into text, and the text is analyzed by automated and AI systems to assess your spoken English. By starting a call, you consent to this recording, transcription, and analysis. You can avoid this by not using the calling features.</p>
 
 <h2>AI Conversation Partner</h2>
-<p>The AI conversation partner is powered by a third-party AI provider (OpenAI). When you use it, your microphone audio and the conversation are sent to that provider in real time to generate responses. Your speech may also be transcribed and analyzed to produce a practice report.</p>
+<p>The AI conversation partner is powered by third-party AI providers. When you use it, your microphone audio is sent in real time to Soniox, which turns it into text. The text of the conversation is sent to DeepSeek, which writes the replies, and the replies are sent to Speechify, which speaks them. If one of these services is not available, your microphone audio and the conversation are sent to a backup service from LiveKit, Google or OpenAI instead. Your speech may also be transcribed and analyzed to produce a practice report.</p>
 
 <h2>Service Providers and Data Sharing</h2>
 <p>We do not sell your personal data. We share data only with the service providers needed to operate Wobble:</p>
@@ -51,7 +51,9 @@
   <li><strong>Google</strong> - sign-in and authentication, and the real-time AI conversation partner (Gemini).</li>
   <li><strong>LiveKit</strong> - real-time audio infrastructure and call recording.</li>
   <li><strong>OpenAI</strong> - real-time AI conversation and speech transcription.</li>
-  <li><strong>DeepSeek</strong> - analysis of transcripts to generate reports.</li>
+  <li><strong>Soniox</strong> - turning your speech into text during a conversation with the AI partner.</li>
+  <li><strong>DeepSeek</strong> - writing the AI partner's replies, and analysis of transcripts to generate reports.</li>
+  <li><strong>Speechify</strong> - speaking the AI partner's replies aloud.</li>
   <li><strong>Cloudflare (R2)</strong> - storage of generated report files.</li>
   <li><strong>Stripe</strong> - payment processing for Premium subscriptions.</li>
   <li><strong>Railway</strong> - application and database hosting.</li>
